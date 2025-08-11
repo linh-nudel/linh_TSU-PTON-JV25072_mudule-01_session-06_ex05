@@ -1,0 +1,22 @@
+* {
+    height: 100%;
+}
+header {
+    background-color: forestgreen;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+div {
+    background-color: rgba(245, 245, 220, 0.776);
+    color: black;
+    text-align: center;
+}
+div .button {
+    background-color: forestgreen;
+    color: white;   
+}
+.button {
+    background-color: rgba(169, 169, 169, 0.849);
+    text-align: center;
+}
